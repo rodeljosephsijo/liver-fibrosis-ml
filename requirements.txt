@@ -1,0 +1,14 @@
+# Python 3.12 versions used to build the supplied joblib model artifacts.
+# Keep these aligned with colab/requirements-colab.txt when loading the models.
+numpy==2.5.4
+pandas==3.1.0
+scikit-learn==1.9.1
+scipy==1.18.1
+xgboost==3.4.1
+catboost==1.2.10
+lightgbm==4.6.0
+shap==0.54.1
+optuna==5.0.0
+matplotlib==3.11.2
+joblib==1.6.0
+gradio>=5.0,<6

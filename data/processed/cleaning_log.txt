@@ -1,0 +1,24 @@
+Loaded 2017-2020: 15560 participants | 2021-2023: 11933 participants
+Combined: 27493 participants, 156 shared columns
+  Age >= 18                                    :  27493 ->  17846
+  Not pregnant                                 :  17846 ->  17718
+  Elastography exam complete (LUAXSTAT=1)      :  17718 ->  13294
+  Liver stiffness (LSM) measured               :  13294 ->  13294
+  >= 10 valid measurements                     :  13294 ->  13294
+  Reliable LSM (IQR/median <= 30%)             :  13294 ->  13294
+  Rows with <= 30% predictors missing          :  13294 ->  12244
+  set 1 implausible HBA1C values to NaN
+Exact duplicate rows (excluding SEQN): 0
+
+Final analytic cohort: 12244 adults, 73 predictors
+  by cycle: {'2017-2020': 7244, '2021-2023': 5000}
+  ADVANCED_FIBROSIS prevalence (LSM>=9.7 kPa): 0.064 (788 cases)
+  LSM median (IQR): 5.0 (4.1-6.2) kPa
+  FIB-4 zone grey   :  25.5% of cohort, advanced fibrosis 8.7%
+  FIB-4 zone high   :   3.2% of cohort, advanced fibrosis 27.1%
+  FIB-4 zone low    :  70.6% of cohort, advanced fibrosis 4.7%
+  FIB-4 zone missing:   0.8% of cohort, advanced fibrosis 4.3%
+
+Split: train 9795 (80%) | test 2449 (20%)
+  train: advanced fibrosis 0.064 | FIB-4 grey zone 0.255 | male 0.482 | mean age 50.3 | 2021-23 share 0.408
+  test: advanced fibrosis 0.064 | FIB-4 grey zone 0.255 | male 0.476 | mean age 50.3 | 2021-23 share 0.408

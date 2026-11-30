@@ -1,0 +1,322 @@
+{
+  "n_train": 9795,
+  "cases": 631,
+  "selected_features": [
+    "FLI",
+    "GGT",
+    "FIB4",
+    "APRI",
+    "CHOLESTEROL",
+    "LEG_LEN",
+    "ARM_CIRC",
+    "AST",
+    "WAIST",
+    "WHTR",
+    "WEIGHT",
+    "BMI",
+    "PULSE",
+    "AGE",
+    "WHR",
+    "HBA1C",
+    "HSI",
+    "GLUCOSE",
+    "CPK",
+    "SBP",
+    "IRON",
+    "BILIRUBIN",
+    "HDL",
+    "HEIGHT",
+    "DIABETES_DX",
+    "MALE",
+    "DBP",
+    "RBC",
+    "LYMPH_PCT",
+    "MCHC"
+  ],
+  "k_curve": {
+    "10": 0.8488459284971649,
+    "15": 0.8515385429514374,
+    "20": 0.8532914228556447,
+    "25": 0.858833504770614,
+    "30": 0.8606339420913227,
+    "40": 0.8609229182475905,
+    "73": 0.8592791609972463
+  },
+  "feature_ranking": {
+    "FLI": 0.11848,
+    "GGT": 0.06091,
+    "FIB4": 0.03934,
+    "APRI": 0.0277,
+    "CHOLESTEROL": 0.02666,
+    "LEG_LEN": 0.02616,
+    "ARM_CIRC": 0.02192,
+    "AST": 0.02101,
+    "WAIST": 0.0207,
+    "WHTR": 0.02006,
+    "WEIGHT": 0.01993,
+    "BMI": 0.01988,
+    "PULSE": 0.0196,
+    "AGE": 0.01914,
+    "WHR": 0.01806,
+    "HBA1C": 0.01793,
+    "HSI": 0.01788,
+    "GLUCOSE": 0.0176,
+    "CPK": 0.0174,
+    "SBP": 0.01679,
+    "IRON": 0.01615,
+    "BILIRUBIN": 0.01579,
+    "HDL": 0.01575,
+    "HEIGHT": 0.01442,
+    "DIABETES_DX": 0.01386,
+    "MALE": 0.01383,
+    "DBP": 0.01381,
+    "RBC": 0.0131,
+    "LYMPH_PCT": 0.01268,
+    "MCHC": 0.01185,
+    "BASO_PCT": 0.01156,
+    "MCV": 0.01152,
+    "BUN": 0.01055,
+    "EOS_PCT": 0.00974,
+    "POTASSIUM": 0.00954,
+    "ALP": 0.00938,
+    "TRIGLYCERIDES": 0.00909,
+    "HIP": 0.00882,
+    "NON_HDL": 0.00868,
+    "NEUT_PCT": 0.00864,
+    "ARM_LEN": 0.00827,
+    "CREATININE": 0.00819,
+    "ALT": 0.00799,
+    "LDH": 0.00794,
+    "WBC": 0.00794,
+    "CALCIUM": 0.00783,
+    "PLATELETS": 0.00768,
+    "SODIUM": 0.00768,
+    "TG_HDL": 0.00763,
+    "HSCRP": 0.00758,
+    "OSMOLALITY": 0.00743,
+    "MPV": 0.00733,
+    "MONO_PCT": 0.00718,
+    "AST_ALT": 0.0071,
+    "GLOBULIN": 0.00695,
+    "RDW": 0.00689,
+    "DRINKS_PER_WEEK": 0.00685,
+    "ALBUMIN": 0.00657,
+    "URIC_ACID": 0.00655,
+    "MCH": 0.00597,
+    "TOTAL_PROTEIN": 0.00587,
+    "TYG": 0.0056,
+    "HEMOGLOBIN": 0.00559,
+    "BICARBONATE": 0.00558,
+    "CHLORIDE": 0.00521,
+    "HEMATOCRIT": 0.00473,
+    "PHOSPHORUS": 0.0045,
+    "VIRAL_HEPATITIS": 0.00373,
+    "ON_DIABETES_PILLS": 0.00233,
+    "SMOKING": 0.00199,
+    "HEAVY_ALCOHOL": 0.00084,
+    "ON_INSULIN": 0.00042,
+    "PREDIABETES_DX": 0.00011
+  },
+  "clf_params": {
+    "colsample_bytree": 0.6206294818356601,
+    "gamma": 0.26520236768172545,
+    "learning_rate": 0.017538386775504868,
+    "max_depth": 3,
+    "min_child_weight": 6,
+    "n_estimators": 564,
+    "reg_alpha": 0.06316036391470119,
+    "reg_lambda": 12.160753618014331,
+    "subsample": 0.7737577462041715
+  },
+  "reg_params": {
+    "colsample_bytree": 0.5326173975306228,
+    "gamma": 0.40498944804725967,
+    "learning_rate": 0.020706012460143135,
+    "max_depth": 5,
+    "min_child_weight": 1,
+    "n_estimators": 914,
+    "reg_alpha": 0.26028455505340986,
+    "reg_lambda": 2.678884242214825,
+    "subsample": 0.761508015946677
+  },
+  "clf_cv_auc": 0.8619513192975535,
+  "reg_cv_r2_log": 0.2973939769096602,
+  "optuna": {
+    "xgb_clf": [
+      {
+        "n_estimators": 325,
+        "max_depth": 4,
+        "learning_rate": 0.015246131149859253,
+        "subsample": 0.855178397541728,
+        "colsample_bytree": 0.5095514256617415,
+        "min_child_weight": 19,
+        "gamma": 1.6085285253857853,
+        "reg_alpha": 7.914108570393195,
+        "reg_lambda": 10.3255713403605,
+        "scale_pos_weight": 6.349596535414681
+      },
+      0.8633798208520767
+    ],
+    "lgb_clf": [
+      {
+        "n_estimators": 354,
+        "max_depth": 3,
+        "num_leaves": 32,
+        "learning_rate": 0.018768731909923942,
+        "subsample": 0.628775569220957,
+        "colsample_bytree": 0.5674421143737186,
+        "min_child_samples": 28,
+        "reg_alpha": 4.104286204393053,
+        "reg_lambda": 0.04139060547428407,
+        "scale_pos_weight": 5.121301106824418
+      },
+      0.8640506398288348
+    ],
+    "cat_clf": [
+      {
+        "iterations": 381,
+        "depth": 6,
+        "learning_rate": 0.029607839774683484,
+        "l2_leaf_reg": 18.39762472188892,
+        "random_strength": 3.274427828604062,
+        "subsample": 0.9271747526644022,
+        "scale_pos_weight": 3.382165122241542
+      },
+      0.865431188395852
+    ],
+    "xgb_reg_l1": [
+      {
+        "n_estimators": 740,
+        "max_depth": 5,
+        "learning_rate": 0.010738117663493732,
+        "subsample": 0.9000178428892548,
+        "colsample_bytree": 0.8081416147650549,
+        "min_child_weight": 1,
+        "reg_alpha": 0.08373769094300275,
+        "reg_lambda": 0.01681538856070324
+      },
+      0.29194071896306484
+    ]
+  },
+  "blend": {
+    "uses_five_component_blend": true,
+    "a": -11.385997067110813,
+    "b": 4.9023708021126495,
+    "recalibration": [
+      -0.6845696727393091,
+      1.0827963798187847
+    ],
+    "oof_previous": {
+      "AUC": 0.8671710980955589,
+      "AUC_grey": 0.8200942170240415
+    },
+    "oof_new": {
+      "AUC": 0.8687349588861811,
+      "AUC_grey": 0.823450698505523
+    }
+  },
+  "threshold": 0.05650216290882079,
+  "operating_points": {
+    "triage_80pct_sensitivity": 0.05650216290882079,
+    "youden_balanced": 0.0569054927132281,
+    "max_f1": 0.19132803831937328,
+    "default_0.5": 0.5
+  },
+  "sensitivity_target": 0.8,
+  "oof_operating_point": {
+    "Sensitivity": 0.8003169572107766,
+    "Specificity": 0.7781536446966391,
+    "PPV": 0.19897557131599686,
+    "NPV": 0.982637453493179,
+    "Balanced_accuracy": 0.7892353009537079,
+    "Accuracy": 0.7795814190913731,
+    "F1": 0.3187125276112338,
+    "Flagged_share": 0.2591117917304747,
+    "TP": 505,
+    "FN": 126,
+    "TN": 7131,
+    "FP": 2033
+  },
+  "baseline": {
+    "C": 1.0,
+    "oof_auc": 0.8579575836266904,
+    "threshold": 0.04910185422823769
+  },
+  "oof_comparison": [
+    {
+      "model (OOF, train)": "XGBoost classifier, random search (previous)",
+      "AUC": 0.8620472620417107,
+      "PR_AUC": 0.390840986353184,
+      "AUC_grey_zone": 0.8154716942820013
+    },
+    {
+      "model (OOF, train)": "XGBoost classifier, Optuna",
+      "AUC": 0.8633798208520767,
+      "PR_AUC": 0.3853213106208023,
+      "AUC_grey_zone": 0.8194424139051333
+    },
+    {
+      "model (OOF, train)": "CatBoost classifier, Optuna",
+      "AUC": 0.865431188395852,
+      "PR_AUC": 0.40247527877599015,
+      "AUC_grey_zone": 0.8181185022742041
+    },
+    {
+      "model (OOF, train)": "LightGBM classifier, Optuna",
+      "AUC": 0.8640506398288348,
+      "PR_AUC": 0.397574662068994,
+      "AUC_grey_zone": 0.8218932748538011
+    },
+    {
+      "model (OOF, train)": "XGBoost regressor (L2), calibrated",
+      "AUC": 0.8561248937307911,
+      "PR_AUC": 0.40904369689206294,
+      "AUC_grey_zone": 0.8090419915529564
+    },
+    {
+      "model (OOF, train)": "Logistic regression alone (baseline)",
+      "AUC": 0.8579575836266904,
+      "PR_AUC": 0.42508959104905447,
+      "AUC_grey_zone": 0.8100633528265108
+    },
+    {
+      "model (OOF, train)": "Previous design: XGBoost + regressor + logistic",
+      "AUC": 0.8671710980955589,
+      "PR_AUC": 0.4290595864638834,
+      "AUC_grey_zone": 0.8200942170240415
+    },
+    {
+      "model (OOF, train)": "Five-component blend \u2605 final",
+      "AUC": 0.8687349588861811,
+      "PR_AUC": 0.42638591341422144,
+      "AUC_grey_zone": 0.823450698505523
+    },
+    {
+      "model (OOF, train)": "FIB-4 (no training)",
+      "AUC": 0.6431348413628961,
+      "PR_AUC": 0.1623974651273896,
+      "AUC_grey_zone": 0.5463846247563353
+    }
+  ],
+  "regression_comparison": [
+    {
+      "regressor (OOF, train)": "XGBoost squared error (triage component)",
+      "R2_log": 0.29800387753816016,
+      "MAE_kPa": 1.7166846278701327,
+      "MedianAE_kPa": 0.9547830139555176,
+      "Within_2kPa": 0.8086778968861664,
+      "Within_2kPa_grey": 0.7628205128205128,
+      "MedianAE_grey": 1.1100394523707453
+    },
+    {
+      "regressor (OOF, train)": "XGBoost L1 / median loss \u2605 tracking tool",
+      "R2_log": 0.29194071896306484,
+      "MAE_kPa": 1.710995414364986,
+      "MedianAE_kPa": 0.9417030535095394,
+      "Within_2kPa": 0.8154160285860133,
+      "Within_2kPa_grey": 0.7768429487179487,
+      "MedianAE_grey": 1.0670656544210422
+    }
+  ],
+  "runtime_s": 992.1067616939545
+}
